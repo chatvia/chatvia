@@ -91,8 +91,7 @@ onMounted(loadFunctions);
                     <p class="font-medium">{{ t('agents.sources.functions.empty_title') }}</p>
                     <p class="mt-1">
                         {{ t('agents.sources.functions.empty_prefix') }}
-                        <Link :href="editFunctions.url()" class="underline">{{ t('agents.sources.functions.settings_link') }}</Link
-                        >.
+                        <Link :href="editFunctions.url()" class="underline">{{ t('agents.sources.functions.settings_link') }}</Link>.
                     </p>
                 </div>
 

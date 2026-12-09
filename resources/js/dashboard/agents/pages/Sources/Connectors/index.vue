@@ -33,8 +33,7 @@ const alwaysLabel = (name: string): string => `${name} — ${t('agents.sources.c
     <AgentLayout :agent="agent" :title="t('agents.sources.page_title.connectors')">
         <template #header-description>
             {{ t('agents.sources.connectors.description_prefix') }}
-            <a :href="editConnectors.url()" class="hover:text-foreground underline">{{ t('agents.sources.connectors.settings_link') }}</a
-            >.
+            <a :href="editConnectors.url()" class="hover:text-foreground underline">{{ t('agents.sources.connectors.settings_link') }}</a>.
         </template>
 
         <div class="flex justify-center">

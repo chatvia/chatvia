@@ -5,6 +5,24 @@ All notable changes to ChatVia.ai are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+## [1.5.2] - 2026-12-18
+
+### Changed
+
+- Spectra is updated to 4.4.4, with the newest prices for AI models. It has no
+  new migrations.
+- PHP and JavaScript packages are updated, among them Laravel 13.48,
+  Filament 5.12.6, Laravel MCP 1.4, Inertia 3.12 and Vite 8.4.4.
+
+### Security
+
+- The updated packages fix published security issues in Symfony (HTTP client,
+  HTTP foundation, HTTP kernel, PSR-7 bridge, mailer, MIME, routing,
+  serializer, HTML sanitizer, error handler), Guzzle and
+  `nette/php-generator`.
+
 ## [1.5.1] - 2026-12-09
 
 ### Changed
@@ -155,7 +173,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 The first public version of ChatVia.ai.
 
-[Unreleased]: https://github.com/chatvia/chatvia/compare/v1.5.1...HEAD
+[Unreleased]: https://github.com/chatvia/chatvia/compare/v1.5.2...HEAD
+[1.5.2]: https://github.com/chatvia/chatvia/compare/v1.5.1...v1.5.2
 [1.5.1]: https://github.com/chatvia/chatvia/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/chatvia/chatvia/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/chatvia/chatvia/compare/v1.3.0...v1.4.0

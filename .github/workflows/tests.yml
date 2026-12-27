@@ -29,8 +29,14 @@ concurrency:
 
 jobs:
   pest:
-    name: Pest
+    name: Pest (PHP ${{ matrix.php }})
     runs-on: ubuntu-latest
+
+    # The Docker image runs PHP 8.6, the complete installation PHP 8.5.
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.5', '8.6']
 
     services:
       postgres:
@@ -104,6 +110,8 @@ jobs:
 
       - name: Set up the PHP app
         uses: ./.github/actions/setup-php-app
+        with:
+          php-version: ${{ matrix.php }}
 
       # The test run installs the Postgres extensions, migrates and seeds the
       # `testing` database by itself, so there is no separate migrate step.

@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Docker: the image runs PHP 8.6.1. The complete installation stays on
+  PHP 8.5, which is still supported; the test suite runs on both.
+- PHP packages are updated, among them Laravel 13.49 and Filament 5.12.7.
+
+### Security
+
+- Docker: PHP 8.6.1 includes the PHP security fixes published on
+  17 December 2026.
+- The updated PHP packages fix published security issues.
+
 ## [1.5.2] - 2026-12-18
 
 ### Changed

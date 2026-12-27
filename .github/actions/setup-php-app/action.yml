@@ -1,5 +1,10 @@
 name: Set up the PHP app
-description: PHP 8.5, Composer dependencies from the cache, the testing environment file and an app key. Run after actions/checkout.
+description: PHP 8.6 (or the version asked for), Composer dependencies from the cache, the testing environment file and an app key. Run after actions/checkout.
+
+inputs:
+  php-version:
+    description: The PHP version to set up. The default is the one the Docker image runs.
+    default: '8.6'
 
 runs:
   using: composite
@@ -7,7 +12,7 @@ runs:
     - name: Setup PHP
       uses: shivammathur/setup-php@v2
       with:
-        php-version: '8.5'
+        php-version: ${{ inputs.php-version }}
         extensions: dom, curl, libxml, mbstring, zip, pcntl, pdo, pdo_pgsql, intl, gd, exif, iconv, fileinfo, redis
         coverage: none
         tools: composer:v2

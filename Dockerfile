@@ -13,10 +13,11 @@
 # Build:  docker build --build-arg SHAKOMAKO_VERSION=$(npm run -s shakomako:version) -t chatvia .
 # The release workflow (.github/workflows/docker.yml) builds it for every v* tag.
 
-# PHP 8.5.12 or newer (composer.json): check-platform-reqs below fails the
-# build on an older one. The tag names the patch release, so raising it is a
+# The image runs PHP 8.6; composer.json also allows 8.5.12 and newer, which the
+# complete installation uses. check-platform-reqs below fails the build on an
+# older one. The tag names the patch release, so raising it is a
 # change here, not a rebuild that happens to pull a newer image.
-ARG PHP_IMAGE=serversideup/php:8.5.13-fpm-nginx-trixie-v5.2.1
+ARG PHP_IMAGE=serversideup/php:8.6.1-fpm-nginx-trixie-v5.2.9
 ARG NODE_IMAGE=node:22-trixie-slim
 # Shakomako, the chat widget, lives in its own repository;
 # `npm run shakomako:build` (scripts/build-shakomako.mjs) reads SHAKOMAKO_REPO

@@ -48,7 +48,7 @@ php artisan migrate --seed
 composer dev                  # app server, queue worker, logs and Vite
 ```
 
-You need PHP 8.5, Composer 2 and Node 22. The system tools listed under
+You need PHP 8.5 or 8.6, Composer 2 and Node 22. The system tools listed under
 [Requirements](#requirements) (pandoc, catdoc, poppler, ffmpeg, WeasyPrint) are optional: without
 one, the app does its work itself or refuses only the files it cannot read.
 Tests of a tool skip when it is not installed.
@@ -59,7 +59,7 @@ containers, with every system tool installed. See [Develop with Laravel Sail](#d
 
 ### Requirements
 
-- **PHP 8.5** with these extensions: `dom`, `fileinfo`, `intl`, `libxml`,
+- **PHP 8.5 or 8.6** with these extensions: `dom`, `fileinfo`, `intl`, `libxml`,
   `openssl` and `pdo` (required by `composer.json`), plus `pdo_pgsql`, `redis`,
   `mbstring`, `curl`, `zip`, `gd`, `exif` and `pcntl`.
 - **Composer 2**

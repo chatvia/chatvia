@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-27
+
 ### Changed
 
 - Docker: the image runs PHP 8.6.1. The complete installation stays on
@@ -185,7 +187,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 The first public version of ChatVia.ai.
 
-[Unreleased]: https://github.com/chatvia/chatvia/compare/v1.5.2...HEAD
+[Unreleased]: https://github.com/chatvia/chatvia/compare/v1.6.0...HEAD
+[1.6.0]: https://github.com/chatvia/chatvia/compare/v1.5.2...v1.6.0
 [1.5.2]: https://github.com/chatvia/chatvia/compare/v1.5.1...v1.5.2
 [1.5.1]: https://github.com/chatvia/chatvia/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/chatvia/chatvia/compare/v1.4.0...v1.5.0

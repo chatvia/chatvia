@@ -56,7 +56,7 @@
         "saade/filament-laravel-log": "^4.0",
         "sentry/sentry-laravel": "^4.29",
         "smalot/pdfparser": "^2.12",
-        "socialiteproviders/microsoft": "^4.7",
+        "socialiteproviders/microsoft": "^5.0",
         "spatie/laravel-data": "^4.15",
         "spatie/laravel-pdf": "^2.0",
         "spatie/laravel-permission": "^8.3",

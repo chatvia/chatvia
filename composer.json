@@ -49,7 +49,7 @@
         "league/html-to-markdown": "^5.2.3",
         "pgvector/pgvector": "^0.2.2",
         "phpoffice/phpspreadsheet": "^5.10",
-        "pontedilana/php-weasyprint": "^2.7",
+        "pontedilana/php-weasyprint": "^3.0",
         "ratchet/pawl": "^0.4.3",
         "resend/resend-php": "^1.16",
         "ryangjchandler/laravel-cloudflare-turnstile": "^3.0",

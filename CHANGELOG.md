@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Spectra: calls to Perplexity (the web search tools) are recorded, with the
+  cost Perplexity reports.
+
+### Changed
+
+- Spectra is updated to 4.5.1, with the newest prices for AI models. It has no
+  new migrations.
+- PHP and JavaScript packages are updated, among them Laravel 13.50,
+  Filament 5.12.7, Livewire 4.4.14, WeasyPrint for PHP 3.0 and Vite 8.4.6.
+
+### Security
+
+- Livewire 4.4.14 fixes a critical security issue: remote code execution
+  through paginated components. The admin panel uses Livewire, so upgrade soon.
+- The updated packages fix published security issues in the email address
+  validator, the Markdown and HTML converters (`league/commonmark`,
+  `league/html-to-markdown`), the Excel reader (`openspout/openspout`) and
+  `nette/php-generator`.
+
 ## [1.6.0] - 2026-12-27
 
 ### Changed

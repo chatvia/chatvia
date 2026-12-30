@@ -52,7 +52,7 @@ jobs:
 
   bash-3:
     name: Installer on bash 3.2
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
@@ -60,9 +60,15 @@ jobs:
 
       # macOS still ships bash 3.2 as /bin/bash, and the installer and the
       # management tool run on it there. This only parses them: it catches
-      # syntax that needs a newer bash, not every runtime difference.
+      # syntax that needs a newer bash, not every runtime difference. The bash
+      # image has the same 3.2.57, so no macOS runner is needed: those are
+      # often unavailable, and a job that gets none is cancelled after 15
+      # minutes, which stops a release.
       - name: Parse with bash 3.2
         run: |
-          /bin/bash --version
-          /bin/bash -n install.sh
-          /bin/bash -n docker/manage
+          docker run --rm -v "$PWD:/repo:ro" --workdir /repo bash:3.2.57 bash -c '
+            set -e
+            bash --version
+            bash -n install.sh
+            bash -n docker/manage
+          '
